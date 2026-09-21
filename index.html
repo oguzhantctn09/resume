@@ -5,33 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Oğuzhan Taçtan — Middleware Engineer</title>
   <meta name="description" content="Oğuzhan Taçtan — Allianz Türkiye bünyesinde Middleware Engineer. OpenShift, Kubernetes ve gözlemlenebilirlik üzerine enterprise altyapı deneyimi."/>
-  <meta name="theme-color" content="#0b0a09"/>
+  <meta name="theme-color" content="#f4f1ec"/>
   <meta property="og:title" content="Oğuzhan Taçtan — Middleware Engineer"/>
   <meta property="og:description" content="Enterprise uygulama altyapısı, OpenShift / Kubernetes ve gözlemlenebilirlik."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://oguzhantactan.com"/>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0a09'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia' font-size='28' fill='%23d4a574'%3EOT%3C/text%3E%3C/svg%3E"/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f4f1ec'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Inter,Arial' font-size='22' font-weight='700' fill='%231c1915'%3EOT%3C/text%3E%3C/svg%3E"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <script>document.documentElement.classList.add("js");</script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg: #0b0a09;
-      --bg-2: #121110;
-      --surface: #171614;
-      --line: rgba(243, 238, 230, 0.09);
-      --line-strong: rgba(243, 238, 230, 0.16);
-      --text: #f3eee6;
-      --muted: #9a9388;
-      --faint: #6e685e;
-      --accent: #d4a574;
-      --accent-soft: rgba(212, 165, 116, 0.14);
-      --serif: "Fraunces", Georgia, serif;
-      --sans: "Outfit", system-ui, sans-serif;
-      --mono: "IBM Plex Mono", ui-monospace, monospace;
+      --bg: #f4f1ec;
+      --bg-2: #ece8e2;
+      --surface: #ffffff;
+      --line: rgba(28, 25, 21, 0.1);
+      --line-strong: rgba(28, 25, 21, 0.16);
+      --text: #1c1915;
+      --muted: #5c574e;
+      --faint: #8a847a;
+      --accent: #8f5a32;
+      --accent-soft: rgba(143, 90, 50, 0.1);
+      --font: "Inter", system-ui, sans-serif;
       --pad: clamp(1.25rem, 4vw, 4.5rem);
       --max: 1120px;
     }
@@ -41,14 +39,14 @@
     body {
       background: var(--bg);
       color: var(--text);
-      font-family: var(--sans);
+      font-family: var(--font);
       font-weight: 400;
       line-height: 1.6;
     }
 
     ::selection {
       background: var(--accent);
-      color: #1a140e;
+      color: #fff;
     }
 
     a { color: inherit; }
@@ -61,8 +59,8 @@
       pointer-events: none;
       z-index: 0;
       background:
-        radial-gradient(1200px 600px at 12% -10%, rgba(212, 165, 116, 0.08), transparent 55%),
-        radial-gradient(900px 500px at 100% 8%, rgba(120, 90, 60, 0.12), transparent 50%);
+        radial-gradient(1200px 600px at 12% -10%, rgba(143, 90, 50, 0.07), transparent 55%),
+        radial-gradient(900px 500px at 100% 8%, rgba(143, 90, 50, 0.05), transparent 50%);
     }
     body::after {
       content: "";
@@ -70,7 +68,7 @@
       inset: 0;
       pointer-events: none;
       z-index: 1;
-      opacity: 0.045;
+      opacity: 0.03;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
@@ -102,7 +100,7 @@
       border-bottom: 1px solid var(--line);
     }
     .nav-logo {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.78rem;
       letter-spacing: 0.22em;
       text-decoration: none;
@@ -116,7 +114,7 @@
       align-items: center;
     }
     .nav-links a {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.7rem;
       color: var(--muted);
       text-decoration: none;
@@ -163,7 +161,7 @@
     }
 
     .kicker {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.72rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
@@ -173,18 +171,16 @@
       max-width: 100%;
     }
     .section-title {
-      font-family: var(--serif);
+      font-family: var(--font);
       font-size: clamp(2.1rem, 4.2vw, 3.4rem);
       font-weight: 600;
-      letter-spacing: -0.03em;
+      letter-spacing: -0.035em;
       line-height: 1.1;
       margin-bottom: 3.5rem;
-      font-optical-sizing: auto;
     }
     .section-title span {
       color: var(--faint);
       font-weight: 500;
-      font-style: italic;
     }
 
     /* ─── HERO ─── */
@@ -209,19 +205,18 @@
       animation: fadeUp 0.7s 0.15s forwards;
     }
     .hero-name {
-      font-family: var(--serif);
-      font-size: clamp(3.4rem, 8vw, 6.4rem);
-      font-weight: 600;
-      line-height: 0.92;
-      letter-spacing: -0.045em;
+      font-family: var(--font);
+      font-size: clamp(3.2rem, 7vw, 5.4rem);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.04em;
       margin: 0.35rem 0 1.4rem;
-      font-optical-sizing: auto;
       opacity: 0;
       animation: fadeUp 0.8s 0.28s forwards;
     }
     .hero-name em {
-      font-style: italic;
-      font-weight: 500;
+      font-style: normal;
+      font-weight: 700;
       color: var(--accent);
     }
     .hero-meta {
@@ -233,7 +228,7 @@
       animation: fadeUp 0.7s 0.42s forwards;
     }
     .chip {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.68rem;
       letter-spacing: 0.06em;
       color: var(--muted);
@@ -245,7 +240,7 @@
     .chip strong { color: var(--text); font-weight: 500; }
     .hero-desc {
       font-size: 1.05rem;
-      font-weight: 300;
+      font-weight: 400;
       line-height: 1.75;
       color: var(--muted);
       max-width: 34rem;
@@ -263,7 +258,7 @@
     }
 
     .btn {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.72rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
@@ -276,11 +271,11 @@
       transition: transform 0.2s, background 0.2s, border-color 0.2s, color 0.2s;
     }
     .btn-primary {
-      background: var(--accent);
-      color: #1a140e;
+      background: var(--text);
+      color: #f4f1ec;
       font-weight: 500;
     }
-    .btn-primary:hover { background: #e2b98a; transform: translateY(-2px); }
+    .btn-primary:hover { background: #3a342e; transform: translateY(-2px); }
     .btn-ghost {
       border: 1px solid var(--line-strong);
       color: var(--muted);
@@ -326,8 +321,8 @@
       inset: 0;
       display: grid;
       place-items: center;
-      background: linear-gradient(160deg, #1c1a17, #12110f);
-      font-family: var(--serif);
+      background: linear-gradient(160deg, #ece8e2, #e4dfd7);
+      font-family: var(--font);
       font-size: 4.5rem;
       color: var(--accent);
       letter-spacing: -0.04em;
@@ -352,7 +347,7 @@
       margin-top: 0.85rem;
       display: flex;
       justify-content: space-between;
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.65rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
@@ -373,12 +368,12 @@
       border: 1px solid var(--line);
     }
     .skill-card {
-      background: var(--bg-2);
+      background: var(--surface);
       padding: 1.85rem 1.6rem 1.7rem;
       transition: background 0.25s;
       min-height: 180px;
     }
-    .skill-card:hover { background: #1b1a17; }
+    .skill-card:hover { background: #faf8f4; }
     .skill-top {
       display: flex;
       justify-content: space-between;
@@ -386,7 +381,7 @@
       margin-bottom: 1.1rem;
     }
     .skill-idx {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.65rem;
       color: var(--accent);
       letter-spacing: 0.12em;
@@ -403,7 +398,7 @@
       gap: 0.4rem;
     }
     .tag {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.68rem;
       padding: 0.28rem 0.55rem;
       color: var(--muted);
@@ -425,7 +420,7 @@
       top: 6rem;
     }
     .exp-period {
-      font-family: var(--serif);
+      font-family: var(--font);
       font-size: 1.35rem;
       font-weight: 500;
       color: var(--accent);
@@ -434,13 +429,13 @@
       margin-bottom: 0.35rem;
     }
     .exp-company {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.72rem;
       color: var(--muted);
       letter-spacing: 0.04em;
     }
     .exp-role {
-      font-family: var(--serif);
+      font-family: var(--font);
       font-size: clamp(1.5rem, 2.4vw, 2rem);
       font-weight: 600;
       letter-spacing: -0.03em;
@@ -458,7 +453,7 @@
       border-left: 2px solid var(--accent);
     }
     .exp-block-title {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.68rem;
       letter-spacing: 0.16em;
       text-transform: uppercase;
@@ -473,8 +468,8 @@
     }
     .exp-block li {
       font-size: 0.95rem;
-      font-weight: 300;
-      color: #c9c2b6;
+      font-weight: 400;
+      color: var(--muted);
       line-height: 1.65;
       padding-left: 1rem;
       position: relative;
@@ -503,36 +498,36 @@
       padding: clamp(1.6rem, 3vw, 2.6rem);
     }
     .edu-period {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.72rem;
       color: var(--accent);
       letter-spacing: 0.12em;
       margin-bottom: 0.7rem;
     }
     .edu-degree {
-      font-family: var(--serif);
+      font-family: var(--font);
       font-size: clamp(1.6rem, 3vw, 2.15rem);
       font-weight: 600;
       letter-spacing: -0.03em;
       margin-bottom: 0.25rem;
     }
     .edu-uni {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.78rem;
       color: var(--muted);
       margin-bottom: 1.25rem;
     }
     .edu-note {
       font-size: 0.98rem;
-      font-weight: 300;
-      color: #c9c2b6;
+      font-weight: 400;
+      color: var(--muted);
       line-height: 1.7;
       max-width: 38rem;
     }
     .edu-note strong { color: var(--text); font-weight: 500; }
     .edu-gpa { text-align: right; }
     .edu-gpa-label {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.65rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
@@ -540,7 +535,7 @@
       margin-bottom: 0.3rem;
     }
     .edu-gpa-val {
-      font-family: var(--serif);
+      font-family: var(--font);
       font-size: 3rem;
       font-weight: 600;
       color: var(--accent);
@@ -557,7 +552,7 @@
     }
     .contact-intro {
       font-size: 1.15rem;
-      font-weight: 300;
+      font-weight: 400;
       line-height: 1.75;
       color: var(--muted);
     }
@@ -578,7 +573,7 @@
       transform: translateX(4px);
     }
     .contact-link-label {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.65rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
@@ -615,7 +610,7 @@
       gap: 1rem;
     }
     footer p {
-      font-family: var(--mono);
+      font-family: var(--font);
       font-size: 0.68rem;
       color: var(--faint);
       letter-spacing: 0.06em;
@@ -667,7 +662,7 @@
         left: 0; right: 0;
         flex-direction: column;
         gap: 0;
-        background: #121110;
+        background: var(--surface);
         border-bottom: 1px solid var(--line);
         padding: 0.5rem 0 1rem;
       }
